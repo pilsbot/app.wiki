@@ -1,6 +1,6 @@
 Road Map:
-1. Robot control
-2. QOS Visualization
-3. GPS-Waypoints handling
-4. Battery voltage Visualization
-5. Perception of outside world
+- Robot control
+- Battery voltage Visualization
+- Debug/QOS Visualization
+- GPS-Waypoints handling
+- Perception of outside world (point cloud, camera)
